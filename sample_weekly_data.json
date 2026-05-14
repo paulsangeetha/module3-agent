@@ -1,0 +1,218 @@
+[
+  {
+    "week": "2026-32",
+    "district": "Dharmapuri",
+    "state": "Tamil Nadu",
+    "total_opd_visits": 6800,
+    "symptom_clusters": {
+      "fever": 420,
+      "diarrhoea": 52,
+      "respiratory": 80,
+      "rash": 12,
+      "jaundice": 4,
+      "vomiting": 30
+    },
+    "lab_confirmed": {
+      "dengue": 3,
+      "malaria": 0,
+      "cholera": 0,
+      "typhoid": 0,
+      "covid": 0
+    },
+    "asha_field_notes": "ASHA workers report fever cluster and platelet drop in two villages.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 230,
+      "diarrhoea": 45,
+      "respiratory": 72
+    }
+  },
+  {
+    "week": "2026-32",
+    "district": "Mysuru",
+    "state": "Karnataka",
+    "total_opd_visits": 7100,
+    "symptom_clusters": {
+      "fever": 140,
+      "diarrhoea": 210,
+      "respiratory": 64,
+      "rash": 8,
+      "jaundice": 3,
+      "vomiting": 175
+    },
+    "lab_confirmed": {
+      "dengue": 0,
+      "malaria": 0,
+      "cholera": 1,
+      "typhoid": 0,
+      "covid": 0
+    },
+    "asha_field_notes": "Village notes mention drinking water contamination near a pipeline and many cases of vomiting.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 130,
+      "diarrhoea": 95,
+      "respiratory": 70
+    }
+  },
+  {
+    "week": "2026-32",
+    "district": "Nilgiris",
+    "state": "Tamil Nadu",
+    "total_opd_visits": 4200,
+    "symptom_clusters": {
+      "fever": 310,
+      "diarrhoea": 38,
+      "respiratory": 58,
+      "rash": 4,
+      "jaundice": 1,
+      "vomiting": 22
+    },
+    "lab_confirmed": {
+      "dengue": 0,
+      "malaria": 2,
+      "cholera": 0,
+      "typhoid": 0,
+      "covid": 0
+    },
+    "asha_field_notes": "Fever with chills reported from forest hamlets after recent rains.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 160,
+      "diarrhoea": 35,
+      "respiratory": 54
+    }
+  },
+  {
+    "week": "2026-32",
+    "district": "Chennai",
+    "state": "Tamil Nadu",
+    "total_opd_visits": 14500,
+    "symptom_clusters": {
+      "fever": 520,
+      "diarrhoea": 110,
+      "respiratory": 680,
+      "rash": 18,
+      "jaundice": 5,
+      "vomiting": 75
+    },
+    "lab_confirmed": {
+      "dengue": 0,
+      "malaria": 0,
+      "cholera": 0,
+      "typhoid": 0,
+      "covid": 3
+    },
+    "asha_field_notes": "PHC notes mention cough cluster in crowded settlements after waterlogging.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 480,
+      "diarrhoea": 105,
+      "respiratory": 360
+    }
+  },
+  {
+    "week": "2026-32",
+    "district": "Madurai",
+    "state": "Tamil Nadu",
+    "total_opd_visits": 7600,
+    "symptom_clusters": {
+      "fever": 210,
+      "diarrhoea": 74,
+      "respiratory": 96,
+      "rash": 7,
+      "jaundice": 2,
+      "vomiting": 40
+    },
+    "lab_confirmed": {
+      "dengue": 0,
+      "malaria": 0,
+      "cholera": 0,
+      "typhoid": 0,
+      "covid": 0
+    },
+    "asha_field_notes": "Routine field reports; no unusual cluster reported.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 190,
+      "diarrhoea": 70,
+      "respiratory": 88
+    }
+  },
+  {
+    "week": "2026-32",
+    "district": "Kodagu",
+    "state": "Karnataka",
+    "total_opd_visits": 3900,
+    "symptom_clusters": {
+      "fever": 280,
+      "diarrhoea": 34,
+      "respiratory": 44,
+      "rash": 3,
+      "jaundice": 1,
+      "vomiting": 20
+    },
+    "lab_confirmed": {
+      "dengue": 0,
+      "malaria": 1,
+      "cholera": 0,
+      "typhoid": 0,
+      "covid": 0
+    },
+    "asha_field_notes": "Fever and shivering reported in forest belt villages.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 150,
+      "diarrhoea": 32,
+      "respiratory": 42
+    }
+  },
+  {
+    "week": "2026-32",
+    "district": "Bengaluru Urban",
+    "state": "Karnataka",
+    "total_opd_visits": 16800,
+    "symptom_clusters": {
+      "fever": 610,
+      "diarrhoea": 130,
+      "respiratory": 740,
+      "rash": 14,
+      "jaundice": 4,
+      "vomiting": 82
+    },
+    "lab_confirmed": {
+      "dengue": 1,
+      "malaria": 0,
+      "cholera": 0,
+      "typhoid": 0,
+      "covid": 4
+    },
+    "asha_field_notes": "Cough and respiratory cluster reported from two urban PHC areas after heavy rain.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 560,
+      "diarrhoea": 125,
+      "respiratory": 420
+    }
+  },
+  {
+    "week": "2026-32",
+    "district": "Ballari",
+    "state": "Karnataka",
+    "total_opd_visits": 6300,
+    "symptom_clusters": {
+      "fever": 350,
+      "diarrhoea": 70,
+      "respiratory": 76,
+      "rash": 20,
+      "jaundice": 3,
+      "vomiting": 44
+    },
+    "lab_confirmed": {
+      "dengue": 2,
+      "malaria": 0,
+      "cholera": 0,
+      "typhoid": 0,
+      "covid": 0
+    },
+    "asha_field_notes": "Fever cluster with platelet drop mentioned near stagnant water sites.",
+    "baseline_same_week_avg_3yr": {
+      "fever": 210,
+      "diarrhoea": 64,
+      "respiratory": 70
+    }
+  }
+]
